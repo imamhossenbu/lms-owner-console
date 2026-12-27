@@ -1,4 +1,23 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="EduPro Owner Console cover with a sample of its code">
+
 # EduPro Owner Console
+
+**Institutions, subscriptions, invoices, plans and custom domains in one place**
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux">
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion">
+
+<a href="https://github.com/imamhossenbu/lms-backend"><b>lms-backend</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/lms-admin-panel"><b>lms-admin-panel</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/lms-academy-site"><b>lms-academy-site</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/lms-website"><b>lms-website</b></a>
+
+</div>
+
+---
 
 Platform-owner app for the EduPro multi-tenant LMS: institutions, subscriptions, invoices, plans & pricing, custom domains and console settings.
 It is separate from the institution admin panel (`lms-admin-panel`), which every subscribed institution uses at `<slug>.edupro.com` or its own domain.
